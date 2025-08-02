@@ -1,10 +1,10 @@
-# 📚 Study Buddy - AI-Powered Learning Assistant
+#  Study Buddy - AI-Powered Learning Assistant
 
 > Transform your study materials into interactive learning experiences with Google Gemini AI
 
 A powerful web application that helps students by explaining their uploaded notes and generating intelligent study questions using Google's advanced Gemini AI.
 
-## ✨ Features
+##  Features
 
 - 📄 **Multi-format Upload**: PDF, DOCX, PNG, JPG, TXT, MD files
 - 🧠 **AI Explanations**: Detailed, structured explanations powered by Google Gemini
@@ -16,16 +16,16 @@ A powerful web application that helps students by explaining their uploaded note
 - ⚡ **Fast Processing**: Instant text extraction and AI analysis
 - 🔧 **Simple Setup**: Easy local development environment
 
-## 🎯 Live Demo
+##  Live Demo
 
-![Study Buddy Demo](https://img.shields.io/badge/Status-Working-brightgreen)
+
 
 1. Upload your study materials
 2. Get AI-powered explanations
 3. Generate practice questions
 4. Enhance your learning experience
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 
@@ -69,7 +69,7 @@ python web_server.py
 
 Visit: **http://localhost:3000**
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 study-buddy/
@@ -105,7 +105,7 @@ study-buddy/
 | Images | `.png`, `.jpg`, `.jpeg` | OCR with pytesseract |
 | Text   | `.txt`, `.md` | Direct reading |
 
-## 🧠 AI Capabilities
+##  AI Capabilities
 
 ### Explanations
 - **Structured Analysis**: Key concepts, definitions, study tips
@@ -145,7 +145,7 @@ uvicorn gemini_main:app --reload --port 8000
 python web_server.py
 ```
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -166,11 +166,9 @@ lsof -ti:8000 | xargs kill -9
 - Maximum file size: Check browser limits
 - OCR requires pytesseract installation
 
-### Browser Cache Issues
-- Force refresh: `Cmd/Ctrl + Shift + R`
-- Check title shows: `✅ Study Buddy - AI Note Assistant (v1.2-FIXED)`
 
-## 📦 Dependencies
+
+##  Dependencies
 
 ### Backend Requirements
 ```
@@ -191,7 +189,7 @@ python-dotenv==1.0.0
   - Ubuntu: `apt-get install tesseract-ocr`
   - Windows: Download from GitHub releases
 
-## 🚀 Deployment
+##  Deployment
 
 ### Local Production
 ```bash
@@ -211,32 +209,15 @@ COPY . .
 CMD ["python", "backend/gemini_main.py"]
 ```
 
-## 🤝 Contributing
 
-1. Fork the repository
-2. Create feature branch: `git checkout -b feature-name`
-3. Commit changes: `git commit -am 'Add feature'`
-4. Push to branch: `git push origin feature-name`
-5. Submit Pull Request
 
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **Google Gemini AI** - Powerful language model
 - **FastAPI** - Excellent web framework
 - **Open Source Community** - Various libraries used
 
-## 📞 Support
-
-- 🐛 **Issues**: [GitHub Issues](https://github.com/yourusername/study-buddy/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/yourusername/study-buddy/discussions)
-- 📧 **Email**: your.email@example.com
-
----
-
-**⭐ Star this repo if you find it helpful!**
-
-Made with ❤️ for students who want to study smarter, not harder. 
